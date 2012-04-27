@@ -1,1 +1,1 @@
-Welcome to the xindi wiki!
+* [Installation] (https://github.com/simonbingham/xindi/wiki/Installation)
