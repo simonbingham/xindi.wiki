@@ -3,3 +3,5 @@
 3. Run the "_setup/setup.sql" SQL script against your database.
 4. Open the Application.cfc file, locate the getConfig method and enter your details.
 5. That's it!
+
+You'll be able to access Xindi's public facing site at [http://localhost/xindi/] (http://localhost/xindi/) and the content management system itself at [http://localhost/xindi/admin] (http://localhost/xindi/admin). The default username and password are 'admin'.
