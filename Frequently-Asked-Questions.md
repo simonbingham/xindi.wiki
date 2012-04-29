@@ -7,3 +7,7 @@ By default Xindi will assume your datasource and project directory have the same
 Change this to:
 
 `this.datasource = "your-datasource-name";`
+
+***
+
+If your question is not answered here please [create a new issue](https://github.com/simonbingham/xindi/issues).
