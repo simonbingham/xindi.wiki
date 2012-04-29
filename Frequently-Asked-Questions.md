@@ -3,7 +3,7 @@
 By default the news feature doesn't appear in the navigation, but can be accessed at [http://localhost/xindi/index.cfm/news] (http://localhost/xindi/index.cfm/news). To make the news feature part of the navigation you need to create a routing from a content managed page to the news feature as follows:
 
 1. In the content management system add a page that will become the news page.
-2. Browse to the page in the public site and make a note of the last part of the url. For example, if the page url is [http://localhost/xindi/index.cfm/latestnews] (http://localhost/xindi/index.cfm/latestnews) we'll need the "/latestnews" page of the url.
+2. Browse to the page in the public site and make a note of the last part of the url. For example, if the page url is [http://localhost/xindi/index.cfm/latestnews] (http://localhost/xindi/index.cfm/latestnews) we'll need the "/latestnews" bit of the url.
 3. Open the Application.cfc file and find the commented out bit of code that reads `,routes = [ { ""="", hint="" } ]`. Remove the "//" from the start of the line to uncomment the code.
 4. In the first set of empty quotation marks enter the last part of your page url (e.g. "/latestnews") and in the second set of empty quotation marks enter "/news".
 5. That's it! Now when you browse to your page it will redirect to the news feature. If it doesn't you may need to reload your application by requesting [http://localhost/xindi/index.cfm?reload] (http://localhost/xindi/index.cfm?reload).
