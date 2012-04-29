@@ -10,4 +10,4 @@ Change this to:
 
 ***
 
-If your question is not answered here please [create a new issue](https://github.com/simonbingham/xindi/issues).
+If your question is not answered above please [create a new issue](https://github.com/simonbingham/xindi/issues).
