@@ -8,6 +8,8 @@ By default the news feature doesn't appear in the navigation, but can be accesse
 4. In the first set of empty quotation marks enter the last part of your page url (e.g. "/latestnews") and in the second set of empty quotation marks enter "/news".
 5. That's it! Now when you browse to your page it will redirect to the news feature. If it doesn't you may need to reload your application by requesting [http://localhost/xindi/index.cfm?reload=true] (http://localhost/xindi/index.cfm?reload=true).
 
+***
+
 ## What do I do if my datasource and Xindi project directory have different names?
 
 By default Xindi will assume your datasource and project directory have the same name. For example, if you installed Xindi to [http://localhost/foobar/] (http://localhost/foobar/) Xindi will assume your datasource is named "foobar". To override this open the Application.cfc file and find the line that reads:
