@@ -1,4 +1,4 @@
-## What do I do if my datasource has a different name to my Xindi project directory?
+## What do I do if my datasource and Xindi project directory have different names?
 
 By default Xindi will assume your datasource and project directory have the same name. For example, if you installed Xindi to [http://localhost/foobar/] (http://localhost/foobar/) Xindi will assume your datasource is named "foobar". To override this open the Application.cfc file and find the line that reads:
 
